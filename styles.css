@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+h1 {
+    font-size: 2em;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 0px 0px;
+}
+
+.nav-container {
+    position: sticky;
+    top: 0px;
+    padding: 30px 0px;
+    background: linear-gradient(to bottom  , white, rgba(255, 255, 255, 0.2));
+    z-index: 1000;
+}
+
+#navbar {
+    width: 90%;
+    font-size: 0.8rem;
+    font-weight: 500;
+    display: flex;
+    justify-content: space-around;
+    background-color: whitesmoke;
+    border-radius: 15px;
+    padding: 15px;
+    margin: 0 auto;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+}
+
+#navbar a {
+    text-decoration: none;
+    color: black;
+}
+
+.page-wrapper {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.section {
+    text-align: center;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#about {
+    height: 40%;
+    gap: 10px;
+}
+
+#projects {
+    height: 60%;
+    gap: 50px;
+}
+
+.project-cards {
+    width: 85%;
+    display: flex;
+    justify-content: space-around;
+    margin: 0 auto;
+}
+
+.project-card {
+    position: relative;
+    width: 350px;
+    height: 200px;
+    display: flex;
+    align-items: end;
+    border-radius: 40px;
+    overflow: hidden;
+    transition: box-shadow 0.4s ease-in-out;
+}
+
+.project-card:hover {
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+}
+
+.project-card img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.project-card .project-name {
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.788);
+    text-align: left;
+    padding: 10px 30px;
+}
+
+.project-card a {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: black;
+}
+
+footer {
+    background-color: whitesmoke;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+}
