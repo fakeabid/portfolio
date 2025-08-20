@@ -68,6 +68,7 @@ header {
 #projects {
     height: 60%;
     gap: 50px;
+    padding: 50px;
 }
 
 .project-cards {
@@ -109,7 +110,7 @@ header {
     padding: 10px 30px;
 }
 
-.project-card a {
+.project-cards a {
     font-size: 0.8rem;
     font-weight: 500;
     color: black;
@@ -121,4 +122,45 @@ footer {
     justify-content: space-between;
     align-items: center;
     padding: 50px;
+    overflow: hidden;
+}
+
+@media (max-width: 768px) {
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    h2 {
+        font-size: 1.3rem;
+    }
+
+    #about {
+        padding: 100px 50px;
+    }
+
+    .page-wrapper {
+        height: auto;
+    }
+
+    #projects {
+        height: auto;
+        gap: 40px;
+        padding-bottom: 100px;
+    }
+
+    .project-cards {
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .project-card {
+        width: 100%;
+        height: 200px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 20px;
+    }
 }
